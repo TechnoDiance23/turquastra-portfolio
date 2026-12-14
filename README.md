@@ -23,7 +23,7 @@ Source code, assets and unannounced design stay private. Status reflects the rep
 | Project | Status | What it is | Technology |
 |---|---|---|---|
 | **Morningfall** | Active, vertical slice | 3D action roguelite with automatic attacks and large enemy waves, for Windows and Android | Unity 6 (URP), C# |
-| **Hegomonica** | Paused (December 2026) | Persistent multiplayer browser strategy game on a real-world map, where players run every state | TypeScript, Node.js, SQLite, Rust/WebAssembly, Capacitor |
+| **Hegomonica** | Preparing for closed beta. No date announced yet. | Persistent multiplayer browser strategy game on a real-world map, where players run every state | TypeScript, Node.js, SQLite, Rust/WebAssembly, Capacitor |
 | **Closing Bell: Exchange Tycoon** | Prototype, paused | Single-player stock-market game from an Istanbul bedroom to New York | Unity 6, C# |
 | **Dominion of Hegemons** | Prototype | Single-player grand strategy (1774 to 1991 and beyond) with a debating parliament | C++20, SDL3, Vulkan, Lua |
 | **Kül Fermanı** | Early prototype, on hold | 2.5D pixel-art story action game | Unity 6, C# |
