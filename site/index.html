@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mehmet Timur AKGÜL · Developer Portfolio</title>
+<meta name="description" content="Games in development, open-source software and data, and an AI-assisted engineering workflow, by Mehmet Timur AKGÜL (TechnoDiance23).">
+<meta property="og:title" content="Mehmet Timur AKGÜL · Developer Portfolio">
+<meta property="og:description" content="Games in development, open-source software and data, and an AI-assisted engineering workflow.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://technodiance23.github.io/turquastra-portfolio/assets/img/atlas-demo.webp">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1020'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%2346d4c4' stroke-width='5'/%3E%3Cpath d='M15 32h34M32 15c8 9 8 25 0 34M32 15c-8 9-8 25 0 34' stroke='%2346d4c4' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top" aria-label="Back to top">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>M. T. AKGÜL</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="nav" aria-label="Sections">
+      <a href="#profile">Profile</a>
+      <a href="#projects">Projects</a>
+      <a href="#open-source">Open source</a>
+      <a href="#engineering">AI-assisted engineering</a>
+      <a href="#stats">Statistics</a>
+      <a href="#vision">Vision</a>
+      <a href="#links">Links</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Developer portfolio · updated 14 December 2026</p>
+      <h1>Mehmet Timur AKGÜL</h1>
+      <p class="lede">Founder and product developer building strategy and action games, open geospatial tools and AI-tool integrations, with a multi-agent, AI-assisted engineering workflow that he designs and directs.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">See the projects</a>
+        <a class="btn" href="https://github.com/TechnoDiance23">GitHub profile</a>
+      </div>
+    </div>
+    <dl class="hero-stats" aria-label="Key figures">
+      <div><dt>Repositories presented</dt><dd>9</dd></div>
+      <div><dt>Commits across them</dt><dd>3,600+</dd></div>
+      <div><dt>Public open-source projects</dt><dd>4</dd></div>
+      <div><dt>Upstream pull requests open</dt><dd>6</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="profile" class="section">
+  <div class="wrap two-col">
+    <div>
+      <h2>Founder profile</h2>
+      <p>Mehmet Timur AKGÜL is an independent founder and product developer from Türkiye who publishes on GitHub as <a href="https://github.com/TechnoDiance23">TechnoDiance23</a>. His projects range from a persistent multiplayer strategy game in TypeScript and Rust to a custom C++20 strategy engine, three Unity games, and four open-source projects released in late 2026.</p>
+      <p>Most of the code in these projects is written by AI coding agents working under his direction. His own work is the part that decides the result: product definition, game and system design, breaking work into tasks, setting rules for the agents, reviewing their output, deciding what is tested and what ships. Commit histories record which agent took part in each change.</p>
+    </div>
+    <div class="card role-card">
+      <h3>Role in every project</h3>
+      <ul class="checks">
+        <li><strong>Founder:</strong> owns the idea, the direction and the decisions.</li>
+        <li><strong>Product developer:</strong> writes the specifications, designs the systems and reviews every result.</li>
+        <li><strong>AI development lead:</strong> runs the agents, their rules, their review loop and their test gates.</li>
+      </ul>
+      <p class="note">Nothing here is presented as hand-written by him when an agent wrote it.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="section alt">
+  <div class="wrap">
+    <h2>Projects in development</h2>
+    <p class="section-lede">Five games, all in private repositories. Source code, assets and unannounced design stay private; what follows is what can be shown. Each status reflects the repository and project records on 14 December 2026.</p>
+
+    <article class="project" id="morningfall">
+      <div class="project-head">
+        <h3>Morningfall</h3>
+        <span class="badge active">Active · vertical slice</span>
+      </div>
+      <p>A 3D action roguelite with automatic attacks and large enemy waves, for Windows and Android. A run changes character partway through, when the world shifts into a harsher phase.</p>
+      <figure class="shots two">
+        <img src="assets/img/morningfall-normal.webp" width="1600" height="685" loading="lazy" alt="Morningfall: the player character surrounded by enemy waves on a dusk battlefield, with the run interface on screen">
+        <img src="assets/img/morningfall-shift.webp" width="1600" height="685" loading="lazy" alt="Morningfall: the same battlefield after the world shift, in red light">
+        <figcaption>Work-in-progress captures from the automated screenshot pipeline (December 2026). Some visual issues are still open.</figcaption>
+      </figure>
+      <dl class="facts">
+        <div><dt>Built so far</dt><dd>Deterministic simulation core, 18 weapon families, up to 384 enemies drawn with GPU instancing, one boss, persistent save slots with signed saves and schema migration, adaptive music, touch, keyboard and gamepad input.</dd></div>
+        <div><dt>Technology</dt><dd>Unity 6 (URP), C# (29 files, about 12,600 lines), Python and shell tooling.</dd></div>
+        <div><dt>Quality</dt><dd>EditMode and PlayMode tests, a headless validation pass that checks a 371-enemy simulation for zero managed allocations, and a screenshot pipeline that rejects blank captures. Work runs in reviewed cycles with before and after captures.</dd></div>
+        <div><dt>Platforms</dt><dd>Windows and Android planned. Not released.</dd></div>
+      </dl>
+    </article>
+
+    <article class="project" id="hegomonica">
+      <div class="project-head">
+        <h3>Hegomonica</h3>
+        <span class="badge paused">Paused · December 2026</span>
+      </div>
+      <p>A persistent multiplayer browser strategy game set on a real-world map. Players run every state themselves: citizenship, parties and elections, constitutions, central banking and exchanges, the press, diplomacy and war. There are no computer-run governments, and the world does not reset between seasons. Hegomonica keeps its own name and identity.</p>
+      <figure class="shots one">
+        <img src="assets/img/hegomonica-banner.webp" width="1376" height="768" loading="lazy" alt="Hegomonica key art: a dark world globe with gold lines">
+        <figcaption>Hegomonica key art.</figcaption>
+      </figure>
+      <dl class="facts">
+        <div><dt>Status</dt><dd>The systems above are built and were being prepared for a closed beta. The founder paused the project in December 2026. A Rust port of the server exists but is not switched on, and the mobile app is not in any store.</dd></div>
+        <div><dt>Technology</dt><dd>TypeScript on Node.js with built-in SQLite and no runtime npm dependencies; a framework-free TypeScript front end with three.js; 18 Rust crates compiled to WebAssembly, a native Node add-on and a server; a Capacitor mobile shell; five interface languages.</dd></div>
+        <div><dt>Architecture</dt><dd>Game server and scheduler, web client, administration tools, mobile shell and a Rust map engine. The map engine was later rewritten as the open-source <a href="#atlas">Turquastra Atlas</a>.</dd></div>
+        <div><dt>Quality</dt><dd>About 2,530 test cases in the server test suite and 292 Rust tests, many of them checking that the Rust and TypeScript versions give the same output. Type checking, integrity checks at build time, a load benchmark, an isolated test world, and a browser screenshot after every interface change.</dd></div>
+        <div><dt>History</dt><dd>3,274 commits and 356 pull requests (337 merged) since October 2026.</dd></div>
+      </dl>
+    </article>
+
+    <article class="project" id="closing-bell">
+      <div class="project-head">
+        <h3>Closing Bell: Exchange Tycoon</h3>
+        <span class="badge paused">Prototype · paused</span>
+      </div>
+      <p>A single-player stock-market game with a comic tone. The player starts trading from a student bedroom in Istanbul and works toward New York, trading stocks, commodities and currencies while keeping a day job and their daily needs in balance.</p>
+      <figure class="shots three">
+        <img src="assets/img/closingbell-kadikoy.webp" width="1600" height="900" loading="lazy" alt="Closing Bell: a low-poly Istanbul street at night with a red tram">
+        <img src="assets/img/closingbell-newyork.webp" width="1600" height="900" loading="lazy" alt="Closing Bell: a New York street at night with a yellow taxi">
+        <img src="assets/img/closingbell-diner.webp" width="1600" height="900" loading="lazy" alt="Closing Bell: the interior of a diner with red booths">
+        <figcaption>In-engine captures of the playable prototype.</figcaption>
+      </figure>
+      <dl class="facts">
+        <div><dt>Built so far</dt><dd>A playable vertical slice: trading terminal and order book, a seeded market simulation, life simulation in two cities, shifts at a diner, saving, and in-game phone and desktop interfaces.</dd></div>
+        <div><dt>Technology</dt><dd>Unity 6, C# (about 42,700 lines in 215 files) split into an engine-free core, a game layer and editor builders; Python and Blender tooling for assets.</dd></div>
+        <div><dt>Quality</dt><dd>Three test assemblies with about 150 test cases, including automated play-through tests and screenshot tests, plus a recorded interface audit.</dd></div>
+        <div><dt>Platforms</dt><dd>Windows (Steam) planned, in English and Turkish. Not released.</dd></div>
+      </dl>
+    </article>
+
+    <article class="project" id="dominion">
+      <div class="project-head">
+        <h3>Dominion of Hegemons</h3>
+        <span class="badge proto">Prototype</span>
+      </div>
+      <p>A single-player grand-strategy game covering 1774 to 1991 and beyond, on a custom engine. Its distinguishing system is a parliament where bills are debated and voted on, alongside diplomacy, military fronts and historical events.</p>
+      <figure class="shots two">
+        <img src="assets/img/dominion-map.webp" width="1440" height="860" loading="lazy" alt="Dominion of Hegemons: the political world map at night with the top resource bar and a minimap">
+        <img src="assets/img/dominion-parliament.webp" width="1440" height="860" loading="lazy" alt="Dominion of Hegemons: the parliament panel showing seats by party and two bills">
+        <figcaption>Interface captures from a visual review round (Turkish interface).</figcaption>
+      </figure>
+      <dl class="facts">
+        <div><dt>Built so far</dt><dd>Ten start dates, more than 500 events, 57 technologies, fronts and battle plans, a division designer, air and naval warfare, alliances, elections and newspaper headlines. Some systems in the design documents are not built yet.</dd></div>
+        <div><dt>Technology</dt><dd>C++20 with CMake and vcpkg; SDL3 and Vulkan; Dear ImGui; Lua 5.4 with sol2 for scripting; 17 GLSL shaders; a GPU province map of about 13,000 provinces compiled from Natural Earth data by its own map compiler.</dd></div>
+        <div><dt>Quality</dt><dd>Eight CTest suites with about 590 assertions, Python data tests, written code reviews and before and after visual review reports.</dd></div>
+        <div><dt>History</dt><dd>153 commits; last update 2 December 2026. Windows build.</dd></div>
+      </dl>
+    </article>
+
+    <article class="project compact" id="kul-fermani">
+      <div class="project-head">
+        <h3>Kül Fermanı</h3>
+        <span class="badge hold">Early prototype · on hold</span>
+      </div>
+      <p>A 2.5D pixel-art story action game with two playable characters, parry, dash and slow-motion combat, and investigation chapters between fights. Unity 6 and C# (about 20,500 lines), with an automated play-test bot that detects soft-locks and errors. The first chapter has been play-tested; development has been on hold since late November 2026. No screenshots are published yet.</p>
+    </article>
+  </div>
+</section>
+
+<section id="open-source" class="section">
+  <div class="wrap">
+    <h2>Open-source contributions</h2>
+    <p class="section-lede">Four public projects released in December 2026 under the Turquastra name, each with continuous integration, a security policy, a code of conduct and contribution guidelines.</p>
+    <div class="oss-grid">
+      <article class="oss" id="atlas">
+        <img src="assets/img/atlas-demo.webp" width="1400" height="860" loading="lazy" alt="Turquastra Atlas demo: world countries coloured by population with one country selected">
+        <div class="oss-body">
+          <h3>Turquastra Atlas</h3>
+          <p class="lic">AGPL-3.0-only · commercial licence available · v0.1.0 (early)</p>
+          <p>A geospatial engine that turns region outlines into GPU meshes and draws them with WebGL2 as a flat map or a globe, answers point-in-region queries, colours regions from thematic data, shades elevation tiles and renders raster tiles on a server. Performance-critical kernels are in Rust, compiled natively and to WebAssembly, with matching TypeScript fallbacks.</p>
+          <p class="uses"><strong>For:</strong> researchers, educators, game and tool developers, and AI agents that need deterministic, testable geometry.</p>
+          <p class="links"><a href="https://github.com/TechnoDiance23/turquastra-atlas">Repository</a> <a href="https://technodiance23.github.io/turquastra-atlas/">Live demo</a></p>
+        </div>
+      </article>
+      <article class="oss">
+        <div class="oss-body">
+          <h3>Turquastra World Data</h3>
+          <p class="lic">Code AGPL-3.0-only · data keeps each source's licence · docs CC BY 4.0</p>
+          <p>Open geospatial datasets with full provenance: 4,596 first-level administrative regions, their adjacency with shared-border lengths, terrain, relief, satellite colour and inland water. A reproducible pipeline downloads every input from its official provider, checks it by SHA-256 and rebuilds the published files. Release 0.1.0 is prepared.</p>
+          <p class="uses"><strong>For:</strong> map and simulation developers who need data they can verify and rebuild.</p>
+          <p class="links"><a href="https://github.com/TechnoDiance23/turquastra-world-data">Repository</a></p>
+        </div>
+      </article>
+      <article class="oss">
+        <img class="contain" src="assets/img/indesign-poster.webp" width="1240" height="1755" loading="lazy" alt="Sample A4 coffee poster created in Adobe InDesign through InDesign MCP">
+        <div class="oss-body">
+          <h3>InDesign MCP</h3>
+          <p class="lic">MIT · independent, not affiliated with Adobe</p>
+          <p>A local Model Context Protocol server for Adobe InDesign on Windows. An AI client describes a layout and InDesign builds a real, editable document: pages, text, shapes, images, styles, PDF and image export, document summaries and find-and-replace. It exposes fixed tools and does not run inline code; an optional UXP panel adds more editing tools.</p>
+          <p class="uses"><strong>For:</strong> designers who want AI help but need editable files, not flat images.</p>
+          <p class="links"><a href="https://github.com/TechnoDiance23/indesign-mcp">Repository</a></p>
+        </div>
+      </article>
+      <article class="oss">
+        <div class="oss-body">
+          <h3>League of Nations Bot</h3>
+          <p class="lic">MIT · Python</p>
+          <p>A configurable Discord bot for diplomatic role-play communities: accreditation and a country registry, a general assembly with one-state-one-vote rules and elections, treaties, an international court, an official gazette, embassies and diplomatic notes, summits, and optional chat translation through self-hosted services. English and Turkish.</p>
+          <p class="uses"><strong>For:</strong> role-play and model-diplomacy communities on Discord.</p>
+          <p class="links"><a href="https://github.com/TechnoDiance23/league-of-nations-bot">Repository</a></p>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="sub">Upstream pull requests</h3>
+    <p>Six pull requests to other open-source projects are open and waiting for maintainer review. None has been merged yet. Each one says in its description that AI tools helped write it.</p>
+    <ul class="pr-list">
+      <li><a href="https://github.com/Open-EO/openeo-python-client/pull/1001">Open-EO/openeo-python-client #1001</a> · recognise requested data item-asset bands</li>
+      <li><a href="https://github.com/Open-EO/openeo-python-client/pull/1002">Open-EO/openeo-python-client #1002</a> · compare Parquet job result assets</li>
+      <li><a href="https://github.com/NousResearch/hermes-agent/pull/168884">NousResearch/hermes-agent #168884</a> · skip startup maintenance for gateway clients</li>
+      <li><a href="https://github.com/NousResearch/hermes-agent/pull/168910">NousResearch/hermes-agent #168910</a> · preserve surrogate RPC responses</li>
+      <li><a href="https://github.com/NousResearch/hermes-agent/pull/168916">NousResearch/hermes-agent #168916</a> · suppress room interruption sentinel</li>
+      <li><a href="https://github.com/NousResearch/hermes-agent/pull/168741">NousResearch/hermes-agent #168741</a> · localise protected instruction approvals (draft)</li>
+    </ul>
+  </div>
+</section>
+
+<section id="engineering" class="section alt">
+  <div class="wrap">
+    <h2>AI-assisted engineering</h2>
+    <p class="section-lede">A small team of AI coding agents does most of the implementation. The founder sets the goals and the rules, reviews the work and decides what ships. The loop below is what the repositories and project records show.</p>
+
+    <ol class="flow" aria-label="Development loop">
+      <li><span>1</span><strong>Specify</strong>Goal, scope and acceptance checks written by the founder.</li>
+      <li><span>2</span><strong>Assign</strong>Work split across agents, often in parallel on separate branches or worktrees.</li>
+      <li><span>3</span><strong>Build</strong>Agents implement under shared repository rules (AGENTS.md and per-agent files).</li>
+      <li><span>4</span><strong>Verify</strong>Tests, type checks, screenshots and independent AI review.</li>
+      <li><span>5</span><strong>Decide</strong>The founder accepts, rejects or sends the work back.</li>
+      <li><span>6</span><strong>Record</strong>Every task leaves a dated work record in a central knowledge base.</li>
+    </ol>
+
+    <div class="table-wrap">
+    <table class="tools">
+      <caption>Tools and practices, separated into what is in use and what is planned</caption>
+      <thead><tr><th scope="col">Tool or practice</th><th scope="col">Status</th><th scope="col">Evidence and use</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Claude and Claude Code (Anthropic)</th><td><span class="tag used">In use</span></td><td>Main implementation and review agent; credited as co-author on more than 1,500 commits across the game repositories.</td></tr>
+        <tr><th scope="row">OpenAI Codex</th><td><span class="tag used">In use</span></td><td>Implementation agent: lead developer on Morningfall, 122 pull-request branches in Hegomonica, interface and content work in Dominion of Hegemons, overnight review tasks.</td></tr>
+        <tr><th scope="row">Gemini (Google), through Antigravity</th><td><span class="tag used">In use</span></td><td>Occasional implementation work, credited on commits in Dominion of Hegemons and Closing Bell.</td></tr>
+        <tr><th scope="row">Grok (xAI)</th><td><span class="tag limited">Limited use</span></td><td>Has its own rule file in Hegomonica and a few commits there.</td></tr>
+        <tr><th scope="row">Grok Build</th><td><span class="tag planned">Planned</span></td><td>Not used yet; considered for the agent team.</td></tr>
+        <tr><th scope="row">Hermes Agent (open source)</th><td><span class="tag used">In use</span></td><td>Runs in the agent workspace; the founder has also opened upstream pull requests to it.</td></tr>
+        <tr><th scope="row">MCP integrations</th><td><span class="tag used">In use</span></td><td>Playwright MCP for browser testing and screenshots, Unity MCP for editor automation and play-tests, Blender MCP for assets, and the founder's own InDesign MCP.</td></tr>
+        <tr><th scope="row">Autonomous agent workspace</th><td><span class="tag used">In use</span></td><td>A containerised workspace on a rented server where agents work on assigned tasks, with resource limits and privileged actions gated behind the founder's approval.</td></tr>
+        <tr><th scope="row">GitHub-based workflow</th><td><span class="tag used">In use</span></td><td>Branches and pull requests per task (356 in Hegomonica); CI on all four public repositories. CI on the private repositories is limited, so their tests run in the agent workspace.</td></tr>
+        <tr><th scope="row">Central knowledge management</th><td><span class="tag used">In use</span></td><td>A private Markdown knowledge base of about 2,100 notes, run on a third-party memory engine: dated work records, decisions, project status and a knowledge graph, synchronised between the founder's computer, GitHub and the agent workspace.</td></tr>
+        <tr><th scope="row">Automated tests and quality audits</th><td><span class="tag used">In use</span></td><td>Test suites in every active repository, visual before and after reviews, security, privacy and search-visibility audits in Hegomonica.</td></tr>
+        <tr><th scope="row">Shared agent work-log protocol</th><td><span class="tag limited">Being rolled out</span></td><td>Repository rules require each agent to leave a work log; automatic collection across repositories is set up but not yet producing records.</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+</section>
+
+<section id="stats" class="section">
+  <div class="wrap">
+    <h2>Development statistics</h2>
+    <p class="section-lede">Counted on 14 December 2026. Commit and pull-request figures come from GitHub. Test figures count the test cases defined in source code, not the results of one run. Line counts exclude third-party code, generated files and dependencies.</p>
+    <div class="table-wrap">
+    <table class="stats">
+      <thead><tr><th scope="col">Project</th><th scope="col">Visibility</th><th scope="col">Since</th><th scope="col">Commits</th><th scope="col">Tests defined</th><th scope="col">Main languages</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Hegomonica</th><td>Private</td><td>Oct 2026</td><td>3,274</td><td>~2,530 + 292 Rust</td><td>TypeScript, Rust</td></tr>
+        <tr><th scope="row">Dominion of Hegemons</th><td>Private</td><td>Nov 2026</td><td>153</td><td>8 suites, ~590 assertions</td><td>C++, Python, GLSL</td></tr>
+        <tr><th scope="row">Closing Bell</th><td>Private</td><td>Nov 2026</td><td>94</td><td>~150</td><td>C#, Python</td></tr>
+        <tr><th scope="row">Morningfall</th><td>Private</td><td>Dec 2026</td><td>35</td><td>7</td><td>C#</td></tr>
+        <tr><th scope="row">Kül Fermanı</th><td>Private</td><td>Nov 2026</td><td>5</td><td>play-test bot</td><td>C#</td></tr>
+        <tr><th scope="row"><a href="https://github.com/TechnoDiance23/turquastra-atlas">Turquastra Atlas</a></th><td>Public</td><td>Dec 2026</td><td>13</td><td>53 Rust + 49 TypeScript</td><td>Rust, TypeScript</td></tr>
+        <tr><th scope="row"><a href="https://github.com/TechnoDiance23/turquastra-world-data">Turquastra World Data</a></th><td>Public</td><td>Dec 2026</td><td>12</td><td>47</td><td>Python</td></tr>
+        <tr><th scope="row"><a href="https://github.com/TechnoDiance23/indesign-mcp">InDesign MCP</a></th><td>Public</td><td>Dec 2026</td><td>21</td><td>~90</td><td>JavaScript</td></tr>
+        <tr><th scope="row"><a href="https://github.com/TechnoDiance23/league-of-nations-bot">League of Nations Bot</a></th><td>Public</td><td>Nov 2026</td><td>15</td><td>68</td><td>Python</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="note">Private repositories cannot be checked from outside; their figures are reported here as counted. The public repositories can be checked by anyone.</p>
+  </div>
+</section>
+
+<section id="vision" class="section alt">
+  <div class="wrap two-col">
+    <div>
+      <h2>Research and future vision</h2>
+      <p>The work has two threads. One is games about systems: economies, parliaments, maps and markets that players can push on and see react. The other is the engineering question behind all of it: how one founder can direct a team of AI agents and still keep every change reviewable, tested and traceable to its source.</p>
+      <p>The open-source projects come out of that combination. Map and data work done for the games is cleaned of anything game-specific and published, so that people and AI agents alike can build on verifiable geometry and data.</p>
+    </div>
+    <div class="card">
+      <h3>Next steps</h3>
+      <ul class="plain">
+        <li>Publish the first Turquastra World Data release and stabilise the Atlas API.</li>
+        <li>Release InDesign MCP 0.4.0 after a live check against a real InDesign installation.</li>
+        <li>Bring Morningfall from vertical slice to a first playable build on Windows and Android.</li>
+        <li>Make the agent work-log protocol produce complete, collected records.</li>
+        <li>Keep contributing fixes to the open-source tools the workflow depends on.</li>
+      </ul>
+      <p class="note">These are plans, not finished work.</p>
+    </div>
+  </div>
+</section>
+
+<section id="links" class="section">
+  <div class="wrap">
+    <h2>Public project links</h2>
+    <ul class="link-grid">
+      <li><a href="https://github.com/TechnoDiance23">GitHub profile<span>TechnoDiance23</span></a></li>
+      <li><a href="https://github.com/TechnoDiance23/turquastra-atlas">Turquastra Atlas<span>Repository</span></a></li>
+      <li><a href="https://technodiance23.github.io/turquastra-atlas/">Atlas live demo<span>GitHub Pages</span></a></li>
+      <li><a href="https://github.com/TechnoDiance23/turquastra-world-data">Turquastra World Data<span>Repository</span></a></li>
+      <li><a href="https://github.com/TechnoDiance23/indesign-mcp">InDesign MCP<span>Repository</span></a></li>
+      <li><a href="https://github.com/TechnoDiance23/league-of-nations-bot">League of Nations Bot<span>Repository</span></a></li>
+      <li><a href="https://github.com/TechnoDiance23/turquastra-portfolio">This portfolio<span>Repository</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>Developed by Mehmet Timur AKGÜL with AI-assisted tooling, including Claude (Anthropic) and OpenAI Codex.</p>
+    <p>Claude, Codex, Gemini, Grok, Adobe InDesign, Discord and other product names belong to their owners. Their mention describes tools that were used and does not mean any affiliation, partnership or endorsement. Game screenshots and artwork: all rights reserved.</p>
+  </div>
+</footer>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
