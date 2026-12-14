@@ -55,8 +55,8 @@ Six upstream pull requests to [Open-EO/openeo-python-client](https://github.com/
 | Claude and Claude Code (Anthropic) | In use: main implementation and review agent |
 | OpenAI Codex | In use: implementation agent |
 | Gemini (Google), through Antigravity | In use, occasionally |
-| Grok (xAI) | Limited use (Hegomonica) |
-| Grok Build | Planned |
+| Grok (xAI) | In use (Hegomonica) |
+| Grok Build | In use |
 | Hermes Agent (open source) | In use |
 | MCP integrations: Playwright, Unity, Blender, InDesign MCP | In use |
 | Containerised agent workspace on a rented server | In use |
