@@ -153,4 +153,6 @@ tbody th { font-weight: 600; }
   .flow { grid-template-columns: 1fr 1fr; }
   .hero-stats dd { font-size: 1.6rem; }
   body { font-size: 15.5px; }
+  th, td { padding: 10px 10px; }
+  .stats th:nth-child(3), .stats td:nth-child(3) { display: none; }
 }
