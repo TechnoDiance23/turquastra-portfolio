@@ -199,6 +199,10 @@ h3 { font-size: 1.5rem; line-height: 1; margin: 0 0 .8rem; letter-spacing: .04em
 .shots.one img { max-height: 32rem; object-fit: cover; width: 100%; }
 .shots img { border: 1px solid var(--ink); background: var(--veg); width: 100%; aspect-ratio: auto; }
 .shots.three img { height: 100%; object-fit: cover; }
+.shots.grid { grid-template-columns: repeat(3, 1fr); }
+.shots.grid img { aspect-ratio: 16 / 9; height: auto; object-fit: cover; }
+.shots.even img { aspect-ratio: 16 / 10; height: auto; object-fit: cover; }
+.shots img.fit { object-fit: contain; background: var(--ink); }
 .shots figcaption { grid-column: 1 / -1; font-size: .88rem; color: var(--ink-2); font-style: italic; }
 .facts { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 clamp(1.5rem, 4vw, 3.5rem); }
 .facts div { padding: .9rem 0; border-top: 1px solid var(--grid); }
@@ -329,6 +333,7 @@ tbody th { font-weight: 600; }
   .lakes .lake, .lakes .lake:nth-child(3) { padding: 1.4rem 0; border-left: 0; }
   .lakes .lake + .lake { border-top: 1px solid var(--water-2); }
   .shots.two, .shots.three { grid-template-columns: 1fr; }
+  .shots.grid { grid-template-columns: 1fr 1fr; }
   .status { margin-left: 0; width: 100%; }
   .roles dl div { grid-template-columns: 1fr; gap: .2rem; }
   .pr-list li { grid-template-columns: 1fr; gap: .2rem; }
