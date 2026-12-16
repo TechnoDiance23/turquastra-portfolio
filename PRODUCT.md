@@ -36,7 +36,7 @@ A solo founder who openly directs a team of AI coding agents and makes every cla
 ## Evidence on Hand
 
 - `site/index.html`: the full approved content (profile, five games, four open-source projects, six upstream PRs, workflow loop, tools table, statistics table, next steps, links).
-- `site/assets/img/`: WebP captures (Morningfall ×2, Closing Bell ×3, Dominion ×2, Hegomonica key art, Atlas demo, InDesign poster). No screenshots exist for Kül Fermanı; none may be invented.
+- `site/assets/img/`: WebP captures (Morningfall ×7 incl. one Blender model capture, Closing Bell ×3, Dominion ×2, Hegomonica key art + local landing globe, Atlas demo, InDesign poster). No screenshots exist for Kül Fermanı; none may be invented.
 - Live Atlas demo: https://technodiance23.github.io/turquastra-atlas/
 
 ## Product Principles
