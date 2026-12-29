@@ -58,7 +58,7 @@
         <li><svg aria-hidden="true" viewBox="0 0 40 24"><ellipse class="k-lake-fill" cx="20" cy="12" rx="16" ry="9"/><ellipse class="k-lake" cx="20" cy="12" rx="16" ry="9"/><ellipse class="k-lake" cx="20" cy="12" rx="8" ry="4"/></svg><span><b>Lake</b> public open-source project. Sounding = commits.</span></li>
         <li><svg aria-hidden="true" viewBox="0 0 40 24"><path class="k-solid" d="M3 12h34"/></svg><span>Solid contour: in active work</span></li>
         <li><svg aria-hidden="true" viewBox="0 0 40 24"><path class="k-dash" d="M3 12h34"/></svg><span>Dashed contour: paused or on hold</span></li>
-        <li><svg aria-hidden="true" viewBox="0 0 40 24"><path class="k-river" d="M2 16c8-10 14 4 22-4s10-4 14-6"/></svg><span><i>Upstream</i>: six open pull requests to other projects</span></li>
+        <li><svg aria-hidden="true" viewBox="0 0 40 24"><path class="k-river" d="M2 16c8-10 14 4 22-4s10-4 14-6"/></svg><span><i>Upstream</i>: six selected pull requests to other projects</span></li>
       </ul>
       <p class="legend-note">Contour count grows with the logarithm of commits. Positions within a month are arranged for legibility, not plotted by date.</p>
     </details>
@@ -72,7 +72,7 @@
       <span><b class="num">9</b> repositories surveyed</span>
       <span><b class="num">3,600+</b> commits across them</span>
       <span><b class="num">4</b> public open-source projects</span>
-      <span><b class="num">6</b> upstream pull requests open</span>
+      <span><b class="num">1</b> upstream contribution landed</span>
     </figcaption>
     <div class="scale" aria-hidden="true"><span class="bar"><i></i><i></i><i></i><i></i></span><span>Oct</span><span>Nov</span><span>Dec 2026</span></div>
   </figure>
@@ -243,15 +243,16 @@
   </div>
 
   <div class="upstream" id="upstream">
-    <h3><i>Upstream</i> pull requests</h3>
-    <p>Six pull requests to other open-source projects are open and waiting for maintainer review. None has been merged yet. Each one says in its description that AI tools helped write it.</p>
+    <h3><i>Upstream</i> contributions</h3>
+    <p><b>Accepted upstream: Hermes Agent.</b> A reliability fix for RPC responses containing unpaired Unicode surrogates landed in upstream main on 25 December 2026 via <a href="https://github.com/NousResearch/hermes-agent/pull/176115">PR #176115</a>, with <a href="https://github.com/NousResearch/hermes-agent/commit/ac9030d28c02c686316e722371718ca9928eaf21">authorship retained</a>. The maintainer <a href="https://github.com/NousResearch/hermes-agent/pull/168910#issuecomment-8166077137">confirmed that the original PR was closed because the work had landed</a>.</p>
+    <p>Six selected pull requests: one contribution landed through a separate PR, three remain open and two were closed without merging. Statuses checked on 29 December 2026. The original pull requests disclose AI assistance.</p>
     <ul class="pr-list">
-      <li><a href="https://github.com/Open-EO/openeo-python-client/pull/1001"><span>Open-EO/openeo-python-client</span><b class="num">#1001</b></a><span class="pr-what">recognise requested data item-asset bands</span></li>
-      <li><a href="https://github.com/Open-EO/openeo-python-client/pull/1002"><span>Open-EO/openeo-python-client</span><b class="num">#1002</b></a><span class="pr-what">compare Parquet job result assets</span></li>
-      <li><a href="https://github.com/NousResearch/hermes-agent/pull/168884"><span>NousResearch/hermes-agent</span><b class="num">#168884</b></a><span class="pr-what">skip startup maintenance for gateway clients</span></li>
-      <li><a href="https://github.com/NousResearch/hermes-agent/pull/168910"><span>NousResearch/hermes-agent</span><b class="num">#168910</b></a><span class="pr-what">preserve surrogate RPC responses</span></li>
-      <li><a href="https://github.com/NousResearch/hermes-agent/pull/168916"><span>NousResearch/hermes-agent</span><b class="num">#168916</b></a><span class="pr-what">suppress room interruption sentinel</span></li>
-      <li><a href="https://github.com/NousResearch/hermes-agent/pull/168741"><span>NousResearch/hermes-agent</span><b class="num">#168741</b></a><span class="pr-what">localise protected instruction approvals (draft)</span></li>
+      <li><a href="https://github.com/Open-EO/openeo-python-client/pull/1001"><span>Open-EO/openeo-python-client</span><b class="num">#1001</b></a><span class="pr-what">recognise requested data item-asset bands (closed without merging)</span></li>
+      <li><a href="https://github.com/Open-EO/openeo-python-client/pull/1002"><span>Open-EO/openeo-python-client</span><b class="num">#1002</b></a><span class="pr-what">compare Parquet job result assets (closed without merging)</span></li>
+      <li><a href="https://github.com/NousResearch/hermes-agent/pull/168884"><span>NousResearch/hermes-agent</span><b class="num">#168884</b></a><span class="pr-what">skip startup maintenance for gateway clients (open)</span></li>
+      <li><a href="https://github.com/NousResearch/hermes-agent/pull/168910"><span>NousResearch/hermes-agent</span><b class="num">#168910</b></a><span class="pr-what">preserve surrogate RPC responses (landed via #176115)</span></li>
+      <li><a href="https://github.com/NousResearch/hermes-agent/pull/168916"><span>NousResearch/hermes-agent</span><b class="num">#168916</b></a><span class="pr-what">suppress room interruption sentinel (open)</span></li>
+      <li><a href="https://github.com/NousResearch/hermes-agent/pull/168741"><span>NousResearch/hermes-agent</span><b class="num">#168741</b></a><span class="pr-what">localise protected instruction approvals (open)</span></li>
     </ul>
   </div>
 </section>
@@ -279,7 +280,7 @@
       <tr><th scope="row">Gemini (Google), through Antigravity</th><td><span class="tag">In use</span></td><td>Occasional implementation work, credited on commits in Dominion of Hegemons and Closing Bell.</td></tr>
       <tr><th scope="row">Grok (xAI)</th><td><span class="tag">In use</span></td><td>Has its own rule file in Hegomonica and a few commits there.</td></tr>
       <tr><th scope="row">Grok Build</th><td><span class="tag">In use</span></td><td>Used by the founder as one of the coding agents.</td></tr>
-      <tr><th scope="row">Hermes Agent (open source)</th><td><span class="tag">In use</span></td><td>Runs in the agent workspace; the founder has also opened upstream pull requests to it.</td></tr>
+      <tr><th scope="row">Hermes Agent (open source)</th><td><span class="tag">In use</span></td><td>Runs in the agent workspace; the founder has contributed a reliability fix that landed in upstream main.</td></tr>
       <tr><th scope="row">MCP integrations</th><td><span class="tag">In use</span></td><td>Playwright MCP for browser testing and screenshots, Unity MCP for editor automation and play-tests, Blender MCP for assets, and the founder's own InDesign MCP.</td></tr>
       <tr><th scope="row">Autonomous agent workspace</th><td><span class="tag">In use</span></td><td>A containerised workspace on a rented server where agents work on assigned tasks, with resource limits and privileged actions gated behind the founder's approval.</td></tr>
       <tr><th scope="row">GitHub-based workflow</th><td><span class="tag">In use</span></td><td>Branches and pull requests per task (356 in Hegomonica); CI on all four public repositories. CI on the private repositories is limited, so their tests run in the agent workspace.</td></tr>

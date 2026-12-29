@@ -96,7 +96,7 @@ if (window.matchMedia('(max-width: 760px)').matches) { var lg = document.getElem
     }
     var rt = el('text', { 'class': 'm-river-label', dy: -12 }, svg);
     var tp = el('textPath', { href: '#river', startOffset: portrait ? '30%' : '56%' }, rt);
-    tp.textContent = 'Upstream · 6 open pull requests';
+    tp.textContent = 'Upstream · 6 selected pull requests';
 
     F.forEach(function (f, fi) {
       var rings = Math.max(2, Math.round(Math.log10(f.c) * 3.4));

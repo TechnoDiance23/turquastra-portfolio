@@ -4,7 +4,7 @@ Games in development, open-source software and data, and the AI-assisted enginee
 
 **Website:** https://technodiance23.github.io/turquastra-portfolio/ · **GitHub:** [TechnoDiance23](https://github.com/TechnoDiance23)
 
-Figures and statuses on this page were checked on **14 December 2026**.
+Project figures and statuses on this page were checked on **14 December 2026**. Upstream contribution statuses were updated on **29 December 2026**.
 
 ## Profile
 
@@ -46,7 +46,22 @@ Details on each project, including what is built and what is not, are on the [we
 | [InDesign MCP](https://github.com/TechnoDiance23/indesign-mcp) | MIT | Local MCP server that lets AI clients build editable Adobe InDesign documents on Windows (unofficial) |
 | [League of Nations Bot](https://github.com/TechnoDiance23/league-of-nations-bot) | MIT | Discord bot for diplomatic role-play communities |
 
-Six upstream pull requests to [Open-EO/openeo-python-client](https://github.com/Open-EO/openeo-python-client/pulls?q=author%3ATechnoDiance23) and [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent/pulls?q=author%3ATechnoDiance23) are open and waiting for review. None has been merged yet.
+### Selected upstream contributions
+
+**Accepted upstream: Hermes Agent.** Contributed a reliability fix that preserves RPC responses containing unpaired Unicode surrogates and prevents the local execution RPC server from failing during encoding. The change landed in upstream main on 25 December 2026 via [PR #176115](https://github.com/NousResearch/hermes-agent/pull/176115), with [authorship retained](https://github.com/NousResearch/hermes-agent/commit/ac9030d28c02c686316e722371718ca9928eaf21). The [original PR #168910](https://github.com/NousResearch/hermes-agent/pull/168910) was [closed by the maintainer because the work had landed](https://github.com/NousResearch/hermes-agent/pull/168910#issuecomment-8166077137).
+
+Of the six selected pull requests, three remain open, one contribution landed through a separate upstream PR, and two were closed without merging.
+
+| Project | Pull request | Status |
+|---|---|---|
+| Hermes Agent | [#168910](https://github.com/NousResearch/hermes-agent/pull/168910) | Landed via #176115 |
+| Hermes Agent | [#168884](https://github.com/NousResearch/hermes-agent/pull/168884) | Open |
+| Hermes Agent | [#168916](https://github.com/NousResearch/hermes-agent/pull/168916) | Open |
+| Hermes Agent | [#168741](https://github.com/NousResearch/hermes-agent/pull/168741) | Open |
+| openEO Python Client | [#1001](https://github.com/Open-EO/openeo-python-client/pull/1001) | Closed without merging |
+| openEO Python Client | [#1002](https://github.com/Open-EO/openeo-python-client/pull/1002) | Closed without merging |
+
+The original pull requests disclose AI assistance.
 
 ## AI-assisted engineering
 
